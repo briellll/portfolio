@@ -407,12 +407,12 @@
         <dt>github</dt>
         <dd><a href="https://github.com/briellll" target="_blank" rel="noopener">@briellll</a></dd>
         <dt>linkedin</dt>
-        <dd><a href="https://linkedin.com/in/carlos-gabriel-78b23a155/" target="_blank" rel="noopener">/in/carlos-gabriel</a></dd>
+        <dd><a href="https://linkedin.com/in/carlosgabrielmorais" target="_blank" rel="noopener">/in/carlosgabrielmorais</a></dd>
       </dl>
 
       <a class="baixar" href="curriculo-gabriel-morais.pdf" download="curriculo-gabriel-morais.pdf">
         <b>Baixar currículo</b>
-        <span>PDF · 2 páginas · 7 KB</span>
+        <span>PDF · 1 página · 5 KB</span>
       </a>
 
       <div class="rodape">sessão aberta há <span data-up>—</span></div>
@@ -431,7 +431,7 @@
   <div class="hint" id="hint">
     <button type="button" data-run="whoami"><b>Quem sou</b><i>whoami</i></button>
     <button type="button" data-run="experiencia"><b>Experiência</b><i>experiencia</i></button>
-    <button type="button" data-run="certs"><b>Formação e cursos</b><i>certs</i></button>
+    <button type="button" data-run="certs"><b>Formação e certificações</b><i>certs</i></button>
     <button type="button" data-run="stack"><b>Ferramentas</b><i>stack</i></button>
     <button type="button" data-run="projects"><b>Projetos</b><i>projects</i></button>
     <button type="button" data-run="contact"><b>Contato</b><i>contact</i></button>
@@ -1181,7 +1181,8 @@
     ['unimed.prestador', '2019', '3.470 ms', 'Analista de Relacionamento com Prestador Jr · atendimento, ERP e parametrização'],
     ['ufopa.si',         '2022', '6.118 ms', 'Sistemas de Informação · UFOPA, cursando'],
     ['unimed.redes',     '2023', '9.204 ms', 'Analista de Redes Jr · infraestrutura, Active Directory e implantação de sistemas'],
-    ['gabriel.shell',    'hoje', '*',        'estudando segurança da informação']
+    ['fortinet.nse',     '2026', '11.380 ms', 'Fortinet NSE 1 e NSE 2 · certificações em cibersegurança'],
+    ['gabriel.shell',    'hoje', '*',      'estudando segurança da informação']
   ];
 
   const FILES = {
@@ -1240,8 +1241,12 @@
       ['li', 'Linux — linha de comando, permissões e hardening'],
       ['li', 'Análise de tráfego de rede'],
       ['li', 'Segurança de identidade e Active Directory'],
-      ['s', 'curso'],
+      ['s', 'certificações'],
+      ['li', 'Fortinet NSE 1 Certified in Cybersecurity — 2026'],
+      ['li', 'Fortinet NSE 2 Certified in Cybersecurity — 2026'],
+      ['s', 'cursos'],
       ['p', 'Cyber Academy 2026 — Laboratório de Segurança Cibernética da FEBRABAN, em parceria com a GoHacking.'],
+      ['p', 'Introdução à Cibersegurança — Cisco Networking Academy.'],
       ['s', 'prática'],
       ['p', 'O comando lab traz seis níveis de linha de comando Linux.']
     ]
@@ -1250,7 +1255,7 @@
   const MAN = {
     lab:         ['lab', 'Abre um laboratório de linha de comando Linux com seis níveis, no estilo do OverTheWire Bandit. Dentro dele os comandos são ls, cat, cd, file e base64.'],
     experiencia: ['experiencia', 'Imprime os dois cargos com empresa, período, atividades e tecnologias.'],
-    certs:       ['certs', 'Formação acadêmica, cursos e idiomas. Também responde por formacao.'],
+    certs:       ['certs', 'Formação acadêmica, certificações, cursos e idiomas. Também responde por formacao.'],
     stack:       ['stack', 'Ferramentas e tecnologias por categoria. Também responde por ferramentas.'],
     scan:       ['scan', 'Mostra as áreas de conhecimento numa grade, com a profundidade de cada uma.'],
     traceroute: ['traceroute', 'Mostra a trajetória profissional em ordem cronológica.'],
@@ -1285,7 +1290,7 @@
       table([
         ['whoami',      'quem sou e no que trabalho'],
         ['experiencia', 'os cargos, com período e atividades'],
-        ['certs',       'formação, cursos e idiomas'],
+        ['certs',       'formação, certificações, cursos e idiomas'],
         ['stack',       'ferramentas e tecnologias'],
         ['traceroute',  'a trajetória em ordem cronológica'],
         ['scan',        'as áreas que eu cubro, numa grade'],
@@ -1541,13 +1546,22 @@
         ['UFOPA', 'Sistemas de Informação <span class="dim">· 2022 — cursando</span>'],
         ['IFPA',  'Técnico em Informática <span class="dim">· 2015 — 2017</span>']
       ]);
+      line('<span class="dim">certificações</span>', 'pad');
+      table([
+        ['Fortinet NSE 2', 'Certified in Cybersecurity <span class="dim">· 2026 — válida até 12/2028</span>'],
+        ['Fortinet NSE 1', 'Certified in Cybersecurity <span class="dim">· 2026 — válida até 12/2028</span>']
+      ]);
       line('<span class="dim">cursos</span>', 'pad');
       table([
-        ['Redes de Computadores', 'Curso em Vídeo'],
-        ['JavaScript',            'Curso em Vídeo'],
-        ['Git e GitHub',          'Curso em Vídeo'],
-        ['Imersão IA',            'Alura'],
-        ['Cyber Academy 2026',    'FEBRABAN · GoHacking']
+        ['Administrador de Redes',     'SENAC-PA <span class="dim">· 2026 · 200h</span>'],
+        ['Trilha do Técnico em Redes', 'SENAI-SC · Cisco Networking Academy <span class="dim">· 2026 · 70h</span>'],
+        ['Cyber Academy 2026',         'FEBRABAN · GoHacking <span class="dim">· 2026 · 40h</span>'],
+        ['Introdução à Cibersegurança','Cisco Networking Academy <span class="dim">· 2026</span>'],
+        ['Conceitos Básicos de Redes', 'SENAC-PA · Cisco Networking Academy <span class="dim">· 2026</span>'],
+        ['Inglês',                     'Kultivi <span class="dim">· 2026 · 114h</span>'],
+        ['Git e GitHub',               'Curso em Vídeo <span class="dim">· 2024 · 20h</span>'],
+        ['JavaScript',                 'Curso em Vídeo <span class="dim">· 2024 · 40h</span>'],
+        ['Imersão IA',                 'Alura <span class="dim">· 2024 · 6h</span>']
       ]);
       line('<span class="dim">idiomas</span>', 'pad');
       table([['português', 'nativo'], ['inglês', 'básico']]);
@@ -1569,7 +1583,7 @@
       line('<span class="dim">canais</span>', 'pad');
       table([
         ['email',     '<span class="cool">carloscgmorais@gmail.com</span>'],
-        ['linkedin',  '<a href="https://linkedin.com/in/carlos-gabriel-78b23a155/" target="_blank" rel="noopener">/in/carlos-gabriel-78b23a155</a>'],
+        ['linkedin',  '<a href="https://linkedin.com/in/carlosgabrielmorais" target="_blank" rel="noopener">/in/carlosgabrielmorais</a>'],
         ['github',    '<a href="https://github.com/briellll" target="_blank" rel="noopener">@briellll</a>'],
         ['local',     'Santarém — Pará'],
         ['currículo', '<a href="curriculo-gabriel-morais.pdf" download="curriculo-gabriel-morais.pdf">baixar em PDF</a>']
@@ -1578,7 +1592,7 @@
 
     // o botão da ficha some em tela estreita; aqui o currículo continua à mão
     curriculo: async () => {
-      line('<span class="dim">currículo em PDF · 2 páginas</span>', 'pad');
+      line('<span class="dim">currículo em PDF · 1 página</span>', 'pad');
       blank();
       line('<a href="curriculo-gabriel-morais.pdf" download="curriculo-gabriel-morais.pdf">baixar curriculo-gabriel-morais.pdf</a>');
       blank();
