@@ -412,7 +412,7 @@
 
       <a class="baixar" href="curriculo-gabriel-morais.pdf" download="curriculo-gabriel-morais.pdf">
         <b>Baixar currículo</b>
-        <span>PDF · 1 página · 5 KB</span>
+        <span>PDF · 1 página · 6 KB</span>
       </a>
 
       <div class="rodape">sessão aberta há <span data-up>—</span></div>
@@ -1160,7 +1160,7 @@
 
   const PROJECTS = [
     { id: 1, nome: 'GLPI SQL AI', tags: 'Python · LangGraph · LangChain · ChromaDB · MySQL',
-      txt: 'Assistente de terminal que responde perguntas em linguagem natural sobre a base do GLPI. Classifica a intenção da pergunta, gera a query SQL, executa e retorna a resposta em português. A arquitetura é multi-agente em LangGraph: um supervisor roteia entre um worker de consulta SQL e um worker de sugestão de solução, este com busca vetorial sobre a base de conhecimento do GLPI indexada em ChromaDB. Um nó de validação de escopo barra perguntas fora do domínio de helpdesk, e o worker de SQL reexecuta a query corrigida quando a execução falha.' },
+      txt: 'Projeto do meu TCC em Sistemas de Informação (UFOPA), aprovado com nota 10. Assistente de terminal que responde perguntas em linguagem natural sobre a base do GLPI. Classifica a intenção da pergunta, gera a query SQL, executa e retorna a resposta em português. A arquitetura é multi-agente em LangGraph: um supervisor roteia entre um worker de consulta SQL e um worker de sugestão de solução, este com busca vetorial sobre a base de conhecimento do GLPI indexada em ChromaDB. Um nó de validação de escopo barra perguntas fora do domínio de helpdesk, e o worker de SQL reexecuta a query corrigida quando a execução falha.' },
 
     { id: 2, nome: 'Implantação e gestão de sistemas', tags: 'ERP · GLPI · parametrização · homologação',
       txt: 'Implantação de sistemas internos de ponta a ponta: levantamento do processo com a área usuária, parametrização de cadastros e regras de negócio, homologação com teste funcional, treinamento dos usuários e suporte à operação. Inclui a documentação dos processos de negócio e a manutenção da documentação técnica.' },
@@ -1179,7 +1179,7 @@
   const HOPS = [
     ['ifpa.tecnico',     '2015', '1.021 ms', 'Técnico em Informática · IFPA'],
     ['unimed.prestador', '2019', '3.470 ms', 'Analista de Relacionamento com Prestador Jr · atendimento, ERP e parametrização'],
-    ['ufopa.si',         '2022', '6.118 ms', 'Sistemas de Informação · UFOPA, cursando'],
+    ['ufopa.si',         '2022', '6.118 ms', 'Sistemas de Informação · UFOPA, concluído (aguardando colação)'],
     ['unimed.redes',     '2023', '9.204 ms', 'Analista de Redes Jr · infraestrutura, Active Directory e implantação de sistemas'],
     ['fortinet.nse',     '2026', '11.380 ms', 'Fortinet NSE 1, 2 e 3 · certificações em cibersegurança'],
     ['gabriel.shell',    'hoje', '*',      'estudando segurança da informação']
@@ -1225,7 +1225,7 @@
     'formacao/ufopa.md': [
       ['h', 'Sistemas de Informação'],
       ['k', 'instituição', 'Universidade Federal do Oeste do Pará — UFOPA'],
-      ['k', 'período',     '01/2022 — em andamento'],
+      ['k', 'período',     '01/2022 — 12/2026 (concluído, aguardando colação de grau)'],
       ['k', 'local',       'Santarém — PA']
     ],
     'formacao/ifpa.md': [
@@ -1544,7 +1544,7 @@
     certs: async () => {
       line('<span class="dim">formação</span>', 'pad');
       table([
-        ['UFOPA', 'Sistemas de Informação <span class="dim">· 2022 — cursando</span>'],
+        ['UFOPA', 'Sistemas de Informação <span class="dim">· 2022 — 2026 · aguardando colação</span>'],
         ['IFPA',  'Técnico em Informática <span class="dim">· 2015 — 2017</span>']
       ]);
       line('<span class="dim">certificações</span>', 'pad');
@@ -1560,10 +1560,7 @@
         ['Cyber Academy 2026',         'FEBRABAN · GoHacking <span class="dim">· 2026 · 40h</span>'],
         ['Introdução à Cibersegurança','Cisco Networking Academy <span class="dim">· 2026</span>'],
         ['Conceitos Básicos de Redes', 'SENAC-PA · Cisco Networking Academy <span class="dim">· 2026</span>'],
-        ['Inglês',                     'Kultivi <span class="dim">· 2026 · 114h</span>'],
-        ['Git e GitHub',               'Curso em Vídeo <span class="dim">· 2024 · 20h</span>'],
-        ['JavaScript',                 'Curso em Vídeo <span class="dim">· 2024 · 40h</span>'],
-        ['Imersão IA',                 'Alura <span class="dim">· 2024 · 6h</span>']
+        ['Inglês',                     'Kultivi <span class="dim">· 2026 · 114h</span>']
       ]);
       line('<span class="dim">idiomas</span>', 'pad');
       table([['português', 'nativo'], ['inglês', 'básico']]);
